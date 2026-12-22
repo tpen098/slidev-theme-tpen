@@ -22,7 +22,7 @@ function role(label: string) {
   return 'variables'
 }
 
-const key = (group: string, name: string) => `${group}\u0000${name}`
+const key = (group: string, name: string) => `${group}::${name}`
 
 // Outline the value that just changed, so students know where to look.
 const previous = ref(new Map<string, Value>())
