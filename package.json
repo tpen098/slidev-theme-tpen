@@ -29,7 +29,10 @@
   "scripts": {
     "dev": "slidev example.md",
     "build": "slidev build example.md",
-    "export": "slidev export example.md"
+    "export": "slidev export example.md",
+    "gallery": "slidev gallery/slides.md",
+    "build:gallery": "slidev build gallery/slides.md --base ./ --out ../dist-gallery",
+    "export:gallery": "slidev export gallery/slides.md --with-clicks"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.2.8",
