@@ -35,7 +35,7 @@ watch(() => props.groups, (groups) => {
     for (const variable of group.variables) {
       const id = key(group.label, variable.name)
       next.set(id, variable.value)
-      if (variable.value !== '' && previous.value.get(id) !== variable.value)
+      if (variable.value !== '' && previous.value.has(id) && previous.value.get(id) !== variable.value)
         marks.add(id)
     }
   }
