@@ -238,7 +238,7 @@ const paths = computed(() => props.edges.flatMap((edge, i) => {
           <marker :id="`${uid}-is-a-${tone}`" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
             <path d="M 1 1 L 13 7 L 1 13 z" fill="var(--tp-canvas)" :stroke="strokeOf(tone)" stroke-width="1.4" />
           </marker>
-          <marker :id="`${uid}-has-${tone}`" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="16" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+          <marker :id="`${uid}-has-${tone}`" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="16" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
             <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" :fill="strokeOf(tone)" />
           </marker>
         </template>
