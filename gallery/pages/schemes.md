@@ -6,7 +6,7 @@ section: Colour Schemes
 
 # Colour Schemes
 
-The default scheme is tpen. Graphite and Classic follow, set with one line.
+The default scheme is tpen. Graphite, Classic and Dark follow, each set with one line.
 
 ---
 layout: title
@@ -219,3 +219,120 @@ day: Classic
 <ClassCard name="Knight" parent="Character" :methods="[{ name: 'use_skill', tag: 'override', state: 'override' }]" />
 <ClassCard name="Mage" parent="Character" :methods="[{ name: 'use_skill', tag: 'override', state: 'override' }]" />
 </ClassRelation>
+
+---
+layout: title
+variant: cover
+cue: Day 03
+scheme: dark
+section: Colour Schemes
+subsection: Dark, Cover
+day: Dark
+---
+
+# Object-Oriented Programming
+
+Keep data and the actions that change it together.
+
+---
+layout: title
+variant: subsection
+scheme: dark
+section: Colour Schemes
+subsection: Dark, Subsection
+---
+
+# Inheritance
+
+A class that starts from another class
+
+---
+layout: code
+scheme: dark
+section: Colour Schemes
+subsection: Dark, Code
+day: Dark
+file: employee.py
+outputPosition: aside
+outputWidth: narrow
+---
+
+::heading::
+
+# Object Creation
+
+::default::
+
+```python {lines:true}
+class Employee:
+    def __init__(self, name):
+        self.name = name
+
+ana = Employee("Ana")
+print(ana.name)  # [!code hl]
+```
+
+::output::
+
+```text
+Ana
+```
+
+---
+layout: exercise
+activity: hands-on
+time: 20 min
+scheme: dark
+section: Colour Schemes
+subsection: Dark, Hands-on
+day: Dark
+---
+
+::heading::
+
+# Constructor Values
+
+::default::
+
+Store every constructor value on `self`.
+
+::check::
+
+Creating `Character("Ayla", 100)` gives a health of `100`.
+
+---
+layout: media
+scheme: dark
+section: Colour Schemes
+subsection: Dark, Diagram
+day: Dark
+---
+
+::heading::
+
+# If Statement
+
+::visual::
+
+<DecisionDiagram input="Height in cm" question="At least 138 cm?" :outcomes="[{ when: '138+', label: 'True', tone: 'good' }, { when: '137', label: 'False', tone: 'bad' }]" />
+
+---
+layout: default
+scheme: dark
+section: Colour Schemes
+subsection: Dark, Callouts
+day: Dark
+---
+
+# Callouts
+
+<Callout type="note">
+
+The name `self` is a convention; Python passes the object in for you.
+
+</Callout>
+<Callout type="tip">
+
+Name methods with verbs: `take_leave`, `add_leave`.
+
+</Callout>

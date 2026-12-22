@@ -47,7 +47,7 @@ Structure, text, code, activities, two diagram boards, media and inline pieces
 
 ## Schemes
 
-The last boards repeat key templates in the Graphite and Classic schemes
+The last boards repeat key templates in the Graphite, Classic and Dark schemes
 
 </li>
 <li>
