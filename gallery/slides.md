@@ -54,7 +54,7 @@ The last boards repeat key templates in the Graphite, Classic and Dark schemes
 
 ## Keys
 
-Arrows move between slides; Space plays the steps inside one
+Arrows move between slides, Space plays the steps inside one, and D switches light and dark
 
 </li>
 
