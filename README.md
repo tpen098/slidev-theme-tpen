@@ -19,7 +19,21 @@ It gives every deck the same frame, type scale and colours, a small set of layou
 
 ## Install
 
-The package isn't on npm yet. Until it is, point a deck at a local copy:
+Install the theme in your deck's project:
+
+```bash
+npm install --save-dev slidev-theme-tpen
+```
+
+Then name it in the deck's headmatter:
+
+```yaml
+---
+theme: tpen
+---
+```
+
+To try changes to the theme before they're published, point a deck at a local copy instead:
 
 ```yaml
 ---
@@ -27,17 +41,7 @@ theme: ../slidev-theme-tpen
 ---
 ```
 
-Once it is published, install it and use the short name:
-
-```bash
-npm install --save-dev slidev-theme-tpen
-```
-
-```yaml
----
-theme: tpen
----
-```
+The installed package also carries the docs, `AGENTS.md` and the agent skill, under `node_modules/slidev-theme-tpen/`.
 
 Slidev 53 or later and Node 22.12 or later are needed.
 
@@ -116,6 +120,8 @@ npm run export:gallery   # PDF, needs Playwright Chromium
 | [Design rules](docs/design-rules.md) | The rules every deck follows, from headlines to traces |
 | [AGENTS.md](AGENTS.md) | Instructions for coding agents working in this repo or writing decks |
 | [Deck-writing skill](skills/slidev-theme-tpen/SKILL.md) | A skill an agent can load to write decks with this theme |
+| [Publishing](docs/publishing.md) | How to release a new version to npm |
+| [Changelog](CHANGELOG.md) | What changed in each release |
 
 ## Development
 

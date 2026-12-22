@@ -4,7 +4,7 @@ Instructions for coding agents that work in this repository or write decks with 
 
 ## What This Repo Is
 
-`slidev-theme-tpen` is a Slidev theme for technical teaching decks. Decks use it with `theme: tpen` (once published to npm) or `theme: <path to this repo>`.
+`slidev-theme-tpen` is a Slidev theme for technical teaching decks. Decks install it from npm and use it with `theme: tpen`, or point at a local copy with `theme: <path to this repo>`.
 
 | Path | Contents |
 | --- | --- |
@@ -57,4 +57,4 @@ PDF export (`npm run export:gallery`) needs Playwright's Chromium.
 - Conventional commits (`feat:`, `fix:`, `docs:`, `refactor:`, `chore:`), with a scope for the gallery (`feat(gallery): ...`).
 - One step per commit, one feature per pull request.
 - Pull request descriptions have four parts: summary, list of changes, notes, and tests or verification done.
-- Don't publish to npm or change the package version unless asked.
+- Don't publish to npm or change the package version unless asked. The steps are in `docs/publishing.md`.
