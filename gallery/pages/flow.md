@@ -113,6 +113,22 @@ day: New
 
 <GridDiagram :columns="4" :nodes="[{ id: 'x', label: 'x1, x2', code: true, row: 1, col: 1 }, { id: 'y', label: 'y1, y2', code: true, row: 2, col: 1 }, { id: 'sx', label: 'sub', row: 1, col: 2 }, { id: 'sy', label: 'sub', row: 2, col: 2 }, { id: 'px', label: 'pow', row: 1, col: 3 }, { id: 'py', label: 'pow', row: 2, col: 3 }, { id: 'add', label: 'add → sqrt', tone: 'concept', row: 1, col: 4, rowSpan: 2 }]" :edges="[{ from: 'x', to: 'sx' }, { from: 'y', to: 'sy' }, { from: 'sx', to: 'px' }, { from: 'sy', to: 'py' }, { from: 'px', to: 'add' }, { from: 'py', to: 'add' }]" />
 
+
+---
+layout: media
+section: Flow Diagrams
+subsection: Free Layout Diagram
+day: New
+---
+
+::heading::
+
+# Request Path
+
+::visual::
+
+<Diagram layout="absolute" :height="300" :nodes="[{ id: 'user', label: 'Browser', x: 12, y: 50 }, { id: 'app', label: 'Flask app', tone: 'concept', x: 50, y: 50 }, { id: 'db', label: 'employees.json', code: true, x: 88, y: 20 }, { id: 'tpl', label: 'list.html', code: true, x: 88, y: 80 }]" :edges="[{ from: 'user', to: 'app', label: 'GET /' }, { from: 'app', to: 'db', label: 'reads' }, { from: 'app', to: 'tpl', label: 'renders' }]" />
+
 ---
 layout: media
 section: Flow Diagrams

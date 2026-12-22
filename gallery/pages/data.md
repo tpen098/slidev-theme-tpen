@@ -41,6 +41,22 @@ day: Existing
 <ObjectCard name="ben" type="Employee" active :fields="[{ name: 'name', value: '&quot;Ben&quot;' }, { name: 'leave', value: 15 }]" />
 </CardRow>
 
+
+---
+layout: media
+section: Data Diagrams
+subsection: Object Collection
+day: Existing
+---
+
+::heading::
+
+# A Team of Employees
+
+::visual::
+
+<ObjectCollection name="team" type="Team" id-label="employee_id" detail-label="leave" :rows="[{ id: 'E001', label: 'Ana', detail: 12 }, { id: 'E002', label: 'Ben', detail: 15 }, { id: 'E003', label: 'Cy', detail: 9 }]" added="E003" />
+
 ---
 layout: media
 section: Data Diagrams
@@ -59,6 +75,28 @@ day: Merged
 <ClassCard name="Knight" parent="Character" :methods="[{ name: 'use_skill', tag: 'override', state: 'override' }]" />
 <ClassCard name="Mage" parent="Character" :methods="[{ name: 'use_skill', tag: 'override', state: 'override' }]" />
 </ClassRelation>
+
+
+---
+layout: media
+section: Data Diagrams
+subsection: Class Tree
+day: Existing
+---
+
+::heading::
+
+# One Parent, Two Subclasses
+
+::visual::
+
+<ClassTree direction="right" label="Square and Circle inherit from the abstract class Shape">
+  <template #parent>
+    <ClassCard compact name="Shape" abstract :methods="[{ name: 'area', tag: 'abstract' }]" />
+  </template>
+  <ClassCard compact name="Square" parent="Shape" :attributes="[{ name: 'side', state: 'new', tag: 'new' }]" :methods="[{ name: 'area', state: 'override', tag: 'side × side' }]" />
+  <ClassCard compact name="Circle" parent="Shape" :attributes="[{ name: 'radius', state: 'new', tag: 'new' }]" :methods="[{ name: 'area', state: 'override', tag: '3.14 × r × r' }]" />
+</ClassTree>
 
 ---
 layout: media
@@ -168,6 +206,27 @@ day: New
     base.css
   app.py  # routes live here
 `" />
+
+---
+layout: media
+section: Data Diagrams
+subsection: Set Box
+clicks: 4
+day: Existing
+---
+
+::heading::
+
+# Set Changes
+
+::visual::
+
+<SetBox name="attendees" :items="[[], ['Ana'], ['Ana', 'Ben'], ['Ana', 'Ben'], ['Ben']][$clicks] ?? ['Ben']" :active="[undefined, 'Ana', 'Ben', 'Ana', undefined][$clicks]" :removed="[undefined, undefined, undefined, undefined, 'Ana'][$clicks]" />
+
+
+::caption::
+
+Adding `"Ana"` a second time changes nothing.
 
 ---
 layout: media

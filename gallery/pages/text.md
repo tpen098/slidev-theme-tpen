@@ -160,6 +160,26 @@ Everything in Python is an object, even an `int`.
 
 </Callout>
 
+
+---
+layout: default
+section: Text and Content
+subsection: Labelled Panel
+day: Existing
+---
+
+# Example Run
+
+<LessonPanel label="Output · one possible order" tone="output">
+
+```text
+Task 2 done
+Task 1 done
+Task 3 done
+```
+
+</LessonPanel>
+
 ---
 layout: default
 section: Text and Content

@@ -346,6 +346,73 @@ print(f"Approved. {15 - days} days left.")
 
 <ConsoleTranscript :lines="[{ prompt: 'Enter your name:', input: 'Ana' }, { text: 'Hello, Ana!' }, { prompt: 'How many leave days?', input: '3' }, { text: 'Approved. 12 days left.' }]" />
 
+
+---
+layout: code
+section: Code
+subsection: Test Cases
+clicks: 2
+day: Existing
+file: ticket.py
+visualPosition: aside
+---
+
+::heading::
+
+# Two Runs
+
+::default::
+
+```python {lines:true}
+age = int(input("Enter age: "))
+if age >= 18:
+    print("Old enough")
+else:
+    print("Too young")
+```
+
+::visual::
+
+<TraceCases label="Output" :step="$clicks" :cases="[{ label: 'Age = 18', tone: 'success', lines: [{ prompt: 'Enter age:', input: '18' }, { text: 'Old enough' }] }, { label: 'Age = 16', tone: 'failure', lines: [{ prompt: 'Enter age:', input: '16' }, { text: 'Too young' }] }]" />
+
+
+---
+layout: code
+section: Code
+subsection: Scrolling Output
+clicks: 3
+day: Existing
+file: expenses.py
+codeSize: dense
+outputPosition: aside
+outputWidth: wide
+---
+
+::heading::
+
+# Long Program Run
+
+::default::
+
+```python {lines:true}
+expenses = []
+while True:
+    cmd = input("Command: ")
+    if cmd == "spend":
+        amount = float(input("Amount: "))
+        expenses.append(amount)
+        print(f"Added {amount}")
+    elif cmd == "total":
+        print(f"Total: {sum(expenses)}")
+    else:
+        break
+```
+
+::output::
+
+<ScrollingTranscript :rows="6" :step="$clicks" :lines="[{ prompt: 'Command:', input: 'spend' }, { prompt: 'Amount:', input: '120' }, { text: 'Added 120.0' }, { prompt: 'Command:', input: 'spend', at: 1 }, { prompt: 'Amount:', input: '80.5', at: 1 }, { text: 'Added 80.5', at: 1 }, { prompt: 'Command:', input: 'total', at: 2 }, { text: 'Total: 200.5', at: 2 }, { prompt: 'Command:', input: 'exit', at: 3 }]" />
+
+
 ---
 layout: default
 section: Code
