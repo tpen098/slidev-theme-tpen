@@ -27,6 +27,10 @@
   overflow: hidden;
   font-size: var(--tp-type-caption);
 }
+.slidev-layout.tp-slide .scrolling-transcript .console-transcript-line {
+  height: var(--transcript-line);
+  align-items: center;
+}
 .slidev-layout.tp-slide .scrolling-transcript[data-scrolled='true'] {
   mask-image: linear-gradient(to bottom, transparent 0, #000 var(--transcript-line));
 }
