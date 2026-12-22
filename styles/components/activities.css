@@ -33,7 +33,7 @@
 .tp-choices li:has(.tp-choices-reveal:not(.slidev-vclick-hidden)) .tp-choices-letter { background: var(--tp-good-ink); color: var(--tp-canvas); }
 
 /* True or false */
-.slidev-layout.tp-slide .tp-true-false { display: grid; margin: 0; padding: 0; list-style: none; }
+.slidev-layout.tp-slide .tp-true-false { display: grid; margin: 0; padding: 0; border-top: 1px solid var(--tp-rule); list-style: none; }
 .slidev-layout.tp-slide .tp-true-false li { display: grid; grid-template-columns: minmax(0, 1fr) 260px; align-items: center; gap: var(--tp-space-3); min-height: 64px; margin: 0; padding: 10px 0; border-bottom: 1px solid var(--tp-rule); font-size: var(--tp-type-card-body); }
 .tp-true-false-answer { display: flex; align-items: center; gap: 10px; }
 .tp-true-false-answer .tp-answer { min-width: 64px; text-align: center; }

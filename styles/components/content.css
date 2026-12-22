@@ -3,9 +3,9 @@
 /* Callout: full width, a coloured title line, no left border card. */
 .tp-callout {
   display: grid;
-  gap: 6px;
+  gap: 4px;
   width: 100%;
-  padding: 12px 18px 14px;
+  padding: 10px 18px 12px;
   border: 1px solid color-mix(in srgb, var(--callout-ink) 22%, transparent);
   border-radius: var(--tp-radius);
   background: var(--callout-wash);
