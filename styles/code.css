@@ -105,6 +105,23 @@
 .slidev-layout.tp-slide .lesson-panel pre :is(code, .line) { font-size: var(--tp-type-caption); }
 .lesson-panel-body .slidev-code-wrapper + p { margin-top: var(--tp-space-1); }
 
+/* Program output reads like the terminal it comes from: a dark console, with typed input still marked. */
+.slidev-layout.tp-slide .lesson-panel[data-tone='output'] {
+  --tp-ink: var(--tp-console-ink);
+  --tp-muted: var(--tp-console-muted);
+  --tp-rule: var(--tp-console-rule);
+  --tp-current-ink: var(--tp-console-ink);
+  --tp-current-muted: var(--tp-console-muted);
+  --tp-syn-fg: var(--tp-console-ink);
+  --tp-input-ink: var(--tp-console-input-ink);
+  --tp-input-wash: var(--tp-console-input-wash);
+  --tp-input-rule: var(--tp-console-input-rule);
+  background: var(--tp-console);
+  color: var(--tp-console-ink);
+}
+.slidev-layout.tp-slide .lesson-panel[data-tone='output'] .lesson-label { color: var(--tp-console-muted); }
+.slidev-layout.tp-slide .lesson-panel[data-tone='output'] pre :is(code, .line) { color: var(--tp-console-ink); }
+
 .tp-prediction { display: grid; align-items: start; }
 .tp-prediction > * { grid-area: 1 / 1; }
 .slidev-layout.tp-slide .tp-prediction > * { margin: 0; }

@@ -14,10 +14,11 @@ const toneStyle = computed(() => {
   const tone = toTone(props.tone, 'neutral')
   return { '--panel-ink': `var(--tp-${tone}-ink)`, '--panel-wash': `var(--tp-${tone}-wash)` }
 })
+const tone = computed(() => toTone(props.tone, 'neutral'))
 </script>
 
 <template>
-  <div class="lesson-panel" :style="toneStyle">
+  <div class="lesson-panel" :data-tone="tone" :style="toneStyle">
     <div class="lesson-label">{{ label }}</div>
     <div class="lesson-panel-body">
       <slot />

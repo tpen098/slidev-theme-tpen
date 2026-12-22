@@ -69,6 +69,16 @@
   --tp-input-wash: #e8f1fc;
   --tp-input-rule: #bccee5;
 
+  /* Console: program output and the terminal, dark like a real terminal */
+  --tp-console: #1b2636;
+  --tp-console-ink: #e9eef5;
+  --tp-console-muted: #aab7c8;
+  --tp-console-rule: #3b4a60;
+  --tp-console-accent: #a8caff;
+  --tp-console-input-ink: #ffe0b3;
+  --tp-console-input-wash: #3a3226;
+  --tp-console-input-rule: #6b5a3f;
+
   /* Syntax colours */
   --tp-syn-fg: #202c3e;
   --tp-syn-bg: var(--tp-surface);
@@ -155,6 +165,9 @@
   --tp-syn-number: #9a5a12;
   --tp-syn-string: #3c6b2a;
   --tp-syn-current: #fbf0e7;
+  --tp-console: #22262c;
+  --tp-console-rule: #474d56;
+  --tp-console-accent: #f2b27a;
 }
 
 /* Classic: deep burgundy openings and serif headlines. Shows a font switch. */
@@ -184,4 +197,7 @@
   --tp-syn-keyword: #8a2246;
   --tp-syn-function: #2b4f8a;
   --tp-syn-current: #f8eef0;
+  --tp-console: #2a1a1e;
+  --tp-console-rule: #5a3a42;
+  --tp-console-accent: #f0b9c4;
 }
