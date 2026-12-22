@@ -32,9 +32,9 @@
 .tp-error-parts dd { margin: 4px 0 0; font: 500 var(--tp-type-caption)/1.3 var(--tp-font-mono); }
 
 /* Terminal: dark, so a shell never looks like a Python listing. */
-.tp-terminal { margin: 0; overflow: hidden; border-radius: var(--tp-radius); background: var(--tp-cover); color: var(--tp-cover-ink); }
-.tp-terminal-title { padding: 6px 16px; border-bottom: 1px solid var(--tp-cover-rule); color: var(--tp-cover-muted); font: 500 var(--tp-type-meta)/1.3 var(--tp-font-mono); }
+.tp-terminal { margin: 0; overflow: hidden; border-radius: var(--tp-radius); background: var(--tp-console); color: var(--tp-console-ink); }
+.tp-terminal-title { padding: 6px 16px; border-bottom: 1px solid var(--tp-console-rule); color: var(--tp-console-muted); font: 500 var(--tp-type-meta)/1.3 var(--tp-font-mono); }
 .slidev-layout.tp-slide pre.tp-terminal-body { margin: 0; padding: 14px 18px; border: 0; background: transparent; color: inherit; font: 400 var(--tp-code)/1.45 var(--tp-font-mono); white-space: pre-wrap; }
 .tp-terminal-line { display: block; }
-.tp-terminal-line[data-kind='out'] { color: var(--tp-cover-muted); opacity: 0.85; }
-.tp-terminal-prompt { color: var(--tp-cover-accent); user-select: none; }
+.tp-terminal-line[data-kind='out'] { color: var(--tp-console-muted); }
+.tp-terminal-prompt { color: var(--tp-console-accent); user-select: none; }
