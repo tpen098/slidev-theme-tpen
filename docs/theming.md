@@ -11,6 +11,7 @@ Three schemes ship with the theme.
 | `tpen` | Default. Navy openings, blue sections, light blue subsections, white content. |
 | `graphite` | Neutral greys with a warm orange accent. |
 | `classic` | Burgundy openings and serif headlines. Shows a font switch. |
+| `dark` | Dark canvas with the same navy family, for dim rooms. Tones and syntax colours are lightened to stay readable. |
 
 Pick one for the whole deck:
 
@@ -129,6 +130,15 @@ Inside a slide, `--accent-ink` and `--accent-wash` hold the slide's current tone
 | --- | --- |
 | `--tp-input-ink`, `--tp-input-wash`, `--tp-input-rule` | What the user types in a transcript |
 
+### Console
+
+The output panel and the terminal draw with these, so they look the same.
+
+| Token | Use |
+| --- | --- |
+| `--tp-console`, `--tp-console-ink`, `--tp-console-muted`, `--tp-console-rule`, `--tp-console-accent` | Console background, text, labels, lines and the prompt |
+| `--tp-console-input-ink`, `--tp-console-input-wash`, `--tp-console-input-rule` | Typed input on the console |
+
 ### Syntax Colours
 
 `--tp-syn-fg`, `--tp-syn-bg`, `--tp-syn-comment`, `--tp-syn-keyword`, `--tp-syn-punctuation`, `--tp-syn-type`, `--tp-syn-function`, `--tp-syn-builtin`, `--tp-syn-number`, `--tp-syn-string`, and for line marks `--tp-syn-added`, `--tp-syn-removed` and `--tp-syn-current`.
@@ -162,7 +172,11 @@ Inside a slide, `--accent-ink` and `--accent-wash` hold the slide's current tone
 
 | Token | Use |
 | --- | --- |
-| `--tp-space-1` to `--tp-space-4` | Gaps, from small to large |
+| `--tp-space-1` to `--tp-space-4` | The base steps: 8, 16, 24 and 32px |
+| `--tp-gap-heading` | Headline block to content, 32px |
+| `--tp-gap-block` | Between content blocks, 24px |
+| `--tp-gap-label` | Headline to activity label or subtext, 12px |
+| `--tp-gap-item` | Between items in one group, 8px |
 | `--tp-gutter` | Slide side margins |
 | `--tp-radius` | Corner radius |
 | `--tp-stroke` | Line width |

@@ -16,7 +16,7 @@ title: Object-Oriented Programming
 routerMode: hash            # works on any static host
 themeConfig:
   course: Python Fundamentals
-  scheme: tpen              # tpen, graphite or classic
+  scheme: tpen              # tpen, graphite, classic or dark
 defaults:
   session: Day 03 · Object-Oriented Programming
 ---
@@ -29,7 +29,7 @@ The theme already sets a 16:9 frame, a 960px canvas, no slide transitions, a lig
 | Key | Type | What it does |
 | --- | --- | --- |
 | `course` | string | Course or event name, shown in the footer. |
-| `scheme` | string | Colour scheme for the whole deck: `tpen` (default), `graphite` or `classic`. |
+| `scheme` | string | Colour scheme for the whole deck: `tpen` (default), `graphite`, `classic` or `dark`. |
 | `fonts` | `{ sans, display, mono }` | Font stacks. See [Theming](theming.md#fonts). |
 | `colors` | object | Token overrides without the `--tp-` prefix. See [Theming](theming.md#token-overrides). |
 
@@ -159,7 +159,7 @@ A listing with its output and an optional visual.
 | `variant` | `listing` (default) or `focus` (one large line) |
 | `prediction` | A prompt such as `What prints?`. Hides the output until the first step. |
 | `outputLabel` | Panel title, default `Output` |
-| `outputTone` | Panel tone, default `output` |
+| `outputTone` | Panel tone. The default, `output`, draws a dark console panel like the terminal. Any other tone draws a light panel. |
 | `outputPosition` | `below` (default) or `aside` |
 | `outputWidth` | `narrow`, `medium`, `wide` or a number of pixels, for `aside` |
 | `visualPosition` | `below` (default), `aside` or `beside-output` |

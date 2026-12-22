@@ -28,6 +28,7 @@ Load [`skills/slidev-theme-tpen/SKILL.md`](skills/slidev-theme-tpen/SKILL.md) an
 - Code then output, top to bottom. Pick `codeSize` (`regular`, `dense`, `tight`) per slide.
 - Typed input is styled as input. Traces start blank.
 - Diagrams are theme components. No Mermaid.
+- Spacing and type follow one hierarchy: 32px headline block to content, 24px between blocks, nothing in the content as large as the headline.
 - No inline styles, per-slide classes or hex colours.
 
 ## Changing the Theme

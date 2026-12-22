@@ -142,6 +142,11 @@ Pictures:
 - Use real screenshots. Never fake an interface.
 - Components take pictures through slots.
 
+Spacing and size:
+
+- Leave gaps to the layouts. They put 32px between the headline block and the content, 24px between blocks, 12px under the headline and 8px between items in a group.
+- Nothing in the content may be as large as the headline. Use colour or weight to make something stand out.
+
 Never:
 
 - Inline `style=` attributes, per-slide classes or hex colours.
