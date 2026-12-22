@@ -70,7 +70,7 @@
 }
 
 /* Default: prose, a grid of peer boxes, or a numbered sequence */
-.tp-prose > :is(p, ul, ol) { max-width: 48ch; }
+.tp-prose > :is(p, ul, ol):not([class]) { max-width: 48ch; }
 /* A block under the headline in a prose slide gets a full section gap, like tables and figures. */
 .slidev-layout.tp-slide .tp-prose > :not(h1, h2, h3, p, ul, ol, .tp-activity) { margin-top: var(--tp-gap-block); }
 .slidev-layout.tp-slide .tp-prose > :not(h1, h2, h3, p, ul, ol, .tp-activity) + :not(h1, h2, h3, p, ul, ol, .tp-activity) { margin-top: var(--tp-gap-item); }
