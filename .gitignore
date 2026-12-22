@@ -6,3 +6,4 @@ components.d.ts
 .DS_Store
 .vite-inspect/
 *-export.pdf
+dist-*/
