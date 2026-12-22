@@ -202,8 +202,13 @@
   --tp-console-accent: #f0b9c4;
 }
 
-/* Dark: the same navy family on a dark canvas, for dim rooms and screens. */
-.tp-slide[data-scheme='dark'] {
+/*
+ * Dark: the same navy family on a dark canvas, for dim rooms and screens.
+ * Also used for the default scheme when a viewer switches Slidev to dark
+ * mode (the D key or the moon button), so students can pick light or dark.
+ */
+.tp-slide[data-scheme='dark'],
+html.dark .tp-slide[data-scheme='tpen'] {
   --tp-canvas: #11161e;
   --tp-ink: #e6ebf2;
   --tp-muted: #a4b0c0;
