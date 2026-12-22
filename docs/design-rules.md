@@ -225,6 +225,9 @@ The title layout handles this through its variants.
 **Flat, with minimal shadows.**
 Code blocks may have a modest shadow. Nothing else does.
 
+**Every slide works in light and dark.**
+Students can switch the default scheme to dark with the D key or the moon button. Colours come from tokens, so a slide that uses only tokens works in both. Check both before sharing.
+
 **Tones come from the token set.**
 Concept, exercise, challenge, hands-on, quiz, refactor, output, good, wait, bad and neutral. Pick the tone by meaning, not by look.
 
@@ -264,4 +267,5 @@ Colours, fonts, sizes and spacing come from `--tp-*` variables. No hex values in
 - Diagrams are theme components, with plain arrows.
 - Screenshots are real and images keep their aspect ratio.
 - No inline styles, per-slide classes or hex colours.
+- The deck reads well with dark mode switched on (press D).
 - The deck builds without warnings and every slide has been looked at in the browser.
