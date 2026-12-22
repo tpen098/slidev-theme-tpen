@@ -4,7 +4,7 @@ Instructions for coding agents that work in this repository or write decks with 
 
 ## What This Repo Is
 
-`slidev-theme-tpen` is a Slidev theme for technical teaching decks. Decks use it with `theme: tpen` (once published to npm) or `theme: <path to this repo>`.
+`slidev-theme-tpen` is a Slidev theme for technical teaching decks. Decks install it from npm and use it with `theme: tpen`, or point at a local copy with `theme: <path to this repo>`.
 
 | Path | Contents |
 | --- | --- |
