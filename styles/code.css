@@ -121,7 +121,7 @@
 }
 
 .tp-code-focus .tp-heading { align-self: stretch; }
-.tp-code-output { align-self: stretch; }
+.tp-slide[data-output-position='below'] .tp-code-output { align-self: stretch; }
 
 /* Output aside: code on the left, a narrow output column on the right. */
 .slidev-layout.tp-slide[data-output-position='aside'] .tp-main {
