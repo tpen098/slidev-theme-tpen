@@ -86,7 +86,7 @@ Run the installer with the default options
 
 ## Check
 
-`python --version` prints the version
+Running `python --version` prints the version
 
 </li>
 
@@ -141,7 +141,7 @@ day: New
 
 <Callout type="note">
 
-`self` is just a name; Python passes the object for you.
+The name `self` is a convention; Python passes the object in for you.
 
 </Callout>
 <Callout type="tip">

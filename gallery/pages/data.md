@@ -114,7 +114,7 @@ day: New
 
 ::caption::
 
-`b = a` copies the arrow, not the list.
+Writing `b = a` copies the arrow, not the list.
 
 ---
 layout: media
@@ -186,7 +186,7 @@ day: Existing
 
 ::caption::
 
-`set1 & set2` keeps `{"c"}`.
+The intersection `set1 & set2` keeps `{"c"}`.
 
 ---
 layout: media
@@ -220,7 +220,7 @@ day: Existing
 
 ::caption::
 
-`staff[1][1]` is `"IT"`.
+The cell `staff[1][1]` holds `"IT"`.
 
 ---
 layout: media
@@ -239,7 +239,7 @@ day: New
 
 ::caption::
 
-`emp["leave"]["left"]` is `12`.
+The path `emp["leave"]["left"]` leads to `12`.
 
 ---
 layout: code

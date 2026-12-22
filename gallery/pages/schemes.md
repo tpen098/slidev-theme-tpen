@@ -86,7 +86,7 @@ Store every constructor value on `self`.
 
 ::check::
 
-`Character("Ayla", 100).health` is `100`.
+Creating `Character("Ayla", 100)` gives a health of `100`.
 
 ---
 layout: media
@@ -116,7 +116,7 @@ day: Graphite
 
 <Callout type="note">
 
-`self` is just a name; Python passes the object for you.
+The name `self` is a convention; Python passes the object in for you.
 
 </Callout>
 <Callout type="tip">

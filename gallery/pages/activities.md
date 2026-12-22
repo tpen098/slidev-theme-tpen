@@ -27,7 +27,7 @@ Write `count_vowels(text)`, which returns how many vowels the text has.
 
 ::check::
 
-`count_vowels("Python")` returns `1`.
+Calling `count_vowels("Python")` returns `1`.
 
 ---
 layout: exercise
@@ -48,7 +48,7 @@ Ignore spaces and letter case. “Never odd or even” counts.
 
 ::check::
 
-`is_palindrome("Race car")` returns `True`.
+Calling `is_palindrome("Race car")` returns `True`.
 
 ---
 layout: exercise
@@ -78,7 +78,7 @@ class Character:
 
 ::check::
 
-`Character("Ayla", 100).health` is `100`.
+Creating `Character("Ayla", 100)` gives a health of `100`.
 
 ---
 layout: exercise
@@ -245,7 +245,7 @@ Your `Company` can add, find and remove employees by ID.
 
 ::check::
 
-`find("E002")` returns Ben, and `find("X")` returns `None`.
+Calling `find("E002")` returns Ben, and `find("X")` returns `None`.
 
 ---
 layout: default
