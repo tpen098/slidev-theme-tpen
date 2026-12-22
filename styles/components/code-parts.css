@@ -1,0 +1,40 @@
+/* Code templates: before and after, anatomy, errors and the terminal. */
+
+.tp-before-after { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: var(--tp-space-3); }
+.tp-before-after[data-direction='stack'] { grid-template-columns: minmax(0, 1fr); gap: var(--tp-space-2); }
+.tp-before-after > section { min-width: 0; }
+.tp-before-after-label { margin-bottom: var(--tp-space-1); color: var(--tp-muted); font-size: var(--tp-type-subtitle); }
+.tp-before-after[data-variant='mistake'] [data-side='before'] .tp-before-after-label { color: var(--tp-bad-ink); font-weight: 600; }
+.tp-before-after[data-variant='mistake'] [data-side='after'] .tp-before-after-label { color: var(--tp-good-ink); font-weight: 600; }
+.tp-before-after[data-variant='mistake'] [data-side='before'] pre { border-color: color-mix(in srgb, var(--tp-bad-ink) 35%, var(--tp-rule)); }
+.tp-before-after[data-variant='mistake'] [data-side='after'] pre { border-color: color-mix(in srgb, var(--tp-good-ink) 35%, var(--tp-rule)); }
+.slidev-layout.tp-slide .tp-before-after-why { grid-column: 1 / -1; color: var(--tp-muted); font-size: var(--tp-type-subtitle); }
+
+.tp-anatomy { display: grid; justify-items: center; margin: 0; }
+.tp-anatomy-line { display: flex; flex-wrap: wrap; align-items: start; justify-content: center; gap: 2px; font: 500 30px/1.2 var(--tp-font-mono); }
+.tp-anatomy[data-size='regular'] .tp-anatomy-line { font-size: 24px; }
+.tp-anatomy-part { display: grid; justify-items: center; gap: 10px; }
+.slidev-layout.tp-slide .tp-anatomy-part > code { padding: 4px 6px; border-radius: 6px; color: var(--tp-ink); font-size: inherit; white-space: pre; }
+.slidev-layout.tp-slide .tp-anatomy-part[data-labelled='true'] > code { background: var(--tp-surface); }
+.tp-anatomy-part[data-labelled='true'] > code { box-shadow: inset 0 0 0 1px var(--tp-rule); }
+.slidev-layout.tp-slide .tp-anatomy-part[data-labelled='true']:is([data-tone='concept']) > code { background: var(--tp-concept-wash); color: var(--tp-concept-ink); }
+.slidev-layout.tp-slide .tp-anatomy-part[data-labelled='true']:is([data-tone='good']) > code { background: var(--tp-good-wash); color: var(--tp-good-ink); }
+.slidev-layout.tp-slide .tp-anatomy-part[data-labelled='true']:is([data-tone='wait']) > code { background: var(--tp-wait-wash); color: var(--tp-wait-ink); }
+.slidev-layout.tp-slide .tp-anatomy-part[data-labelled='true']:is([data-tone='quiz']) > code { background: var(--tp-quiz-wash); color: var(--tp-quiz-ink); }
+.tp-anatomy-label { color: var(--tp-muted); font: 500 var(--tp-type-small)/1.2 var(--tp-font-sans); white-space: nowrap; }
+.tp-anatomy-label::before { display: block; color: var(--tp-line); text-align: center; content: '↑'; }
+
+.tp-error { display: grid; gap: var(--tp-space-2); }
+.slidev-layout.tp-slide .tp-error-trace pre { border-color: color-mix(in srgb, var(--tp-bad-ink) 30%, var(--tp-rule)); }
+.tp-error-parts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--tp-space-2); margin: 0; }
+.tp-error-parts > div { padding: 10px 14px; border-radius: var(--tp-radius); background: var(--tp-bad-wash); }
+.tp-error-parts dt { color: var(--tp-bad-ink); font-size: var(--tp-type-meta); font-weight: 650; letter-spacing: 0.025em; }
+.tp-error-parts dd { margin: 4px 0 0; font: 500 var(--tp-type-caption)/1.3 var(--tp-font-mono); }
+
+/* Terminal: dark, so a shell never looks like a Python listing. */
+.tp-terminal { margin: 0; overflow: hidden; border-radius: var(--tp-radius); background: var(--tp-cover); color: var(--tp-cover-ink); }
+.tp-terminal-title { padding: 6px 16px; border-bottom: 1px solid var(--tp-cover-rule); color: var(--tp-cover-muted); font: 500 var(--tp-type-meta)/1.3 var(--tp-font-mono); }
+.slidev-layout.tp-slide .tp-terminal-body { margin: 0; padding: 14px 18px; border: 0; background: transparent; color: inherit; font: 400 var(--tp-code)/1.45 var(--tp-font-mono); white-space: pre-wrap; }
+.tp-terminal-line { display: block; }
+.tp-terminal-line[data-kind='out'] { color: var(--tp-cover-muted); opacity: 0.85; }
+.tp-terminal-prompt { color: var(--tp-cover-accent); user-select: none; }
