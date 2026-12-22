@@ -157,7 +157,7 @@ const paths = computed(() => props.edges.flatMap((edge, i) => {
     const nx = mx - cx
     const ny = my - cy
     const len = Math.hypot(nx, ny) || 1
-    const bend = Math.hypot(p2.x - p1.x, p2.y - p1.y) * 0.28
+    const bend = Math.hypot(p2.x - p1.x, p2.y - p1.y) * 0.16
     const qx = mx + (nx / len) * bend
     const qy = my + (ny / len) * bend
     d = `M ${p1.x} ${p1.y} Q ${qx} ${qy} ${p2.x} ${p2.y}`

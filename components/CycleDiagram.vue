@@ -14,7 +14,7 @@ const props = withDefaults(defineProps<{
   current?: number
   height?: number
   label?: string
-}>(), { height: 340 })
+}>(), { height: 300 })
 
 const graph = computed(() => {
   const count = props.steps.length
@@ -27,7 +27,7 @@ const graph = computed(() => {
       tone: step.tone ?? (props.current === i ? 'concept' : undefined),
       active: props.current === i,
       x: 50 + 36 * Math.cos(angle),
-      y: 50 + 38 * Math.sin(angle),
+      y: 50 + 36 * Math.sin(angle),
     }
   })
   if (props.center)

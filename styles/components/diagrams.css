@@ -168,4 +168,5 @@
 .tp-nested-branch { margin-left: 22px; padding-left: 18px; border-left: var(--tp-stroke) solid var(--tp-rule); }
 
 /* Memory: names point at objects. */
+.tp-diagram-node[data-shape='plain'] .tp-diagram-label[data-code='true'] { font-size: var(--tp-type-subhead); font-weight: 600; }
 .tp-memory-name { font: 600 var(--tp-type-card-body)/1 var(--tp-font-mono); }
