@@ -1,0 +1,266 @@
+/*
+ * Design tokens. Every colour, font and size the theme draws with comes from
+ * these variables. A colour scheme only redefines them; components never
+ * hard-code a value.
+ *
+ * Schemes: tpen (default), graphite, classic, dark.
+ * Pick one for a deck with `themeConfig.scheme`, or for one slide with
+ * the `scheme` frontmatter key.
+ */
+
+:root,
+.tp-slide {
+  /* Fonts */
+  --tp-font-sans: 'Inter Variable', 'Inter', system-ui, sans-serif;
+  --tp-font-display: var(--tp-font-sans);
+  --tp-font-mono: 'Source Code Pro Variable', 'Source Code Pro', ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace;
+
+  /* Content canvas */
+  --tp-canvas: #ffffff;
+  --tp-ink: #182232;
+  --tp-muted: #4b5a6c;
+  --tp-rule: #ced6de;
+  --tp-surface: #f2f5f8;
+  --tp-line: #8392a6;
+
+  /* Opening and closing slides */
+  --tp-cover: #162234;
+  --tp-cover-ink: #ffffff;
+  --tp-cover-muted: #e5edf7;
+  --tp-cover-rule: #43536a;
+  --tp-cover-accent: #a8caff;
+
+  /* Section dividers */
+  --tp-section: #294c75;
+  --tp-section-ink: #ffffff;
+  --tp-section-muted: #e5edf7;
+  --tp-section-rule: #6784a5;
+
+  /* Subsection dividers */
+  --tp-subsection: #eaf2fc;
+  --tp-subsection-rule: #bdcfe3;
+
+  /* Tones: ink for text and lines, wash for fills */
+  --tp-concept-ink: #345a91;
+  --tp-concept-wash: #eaf0f7;
+  --tp-exercise-ink: #8b4c12;
+  --tp-exercise-wash: #faf2e3;
+  --tp-challenge-ink: #9c3658;
+  --tp-challenge-wash: #faedf2;
+  --tp-hands-on-ink: #346249;
+  --tp-hands-on-wash: #eaf4ed;
+  --tp-quiz-ink: #694597;
+  --tp-quiz-wash: #f2eff7;
+  --tp-refactor-ink: #23646f;
+  --tp-refactor-wash: #e8f4f5;
+  --tp-output-ink: #3f5168;
+  --tp-output-wash: #eef1f5;
+  --tp-good-ink: #346249;
+  --tp-good-wash: #eaf4ed;
+  --tp-wait-ink: #8b4c12;
+  --tp-wait-wash: #faf2e3;
+  --tp-bad-ink: #a13840;
+  --tp-bad-wash: #faeef0;
+  --tp-neutral-ink: #4b5a6c;
+  --tp-neutral-wash: #f1f3f6;
+
+  /* What a user typed, kept apart from what a program printed */
+  --tp-input-ink: #21466f;
+  --tp-input-wash: #e8f1fc;
+  --tp-input-rule: #bccee5;
+
+  /* Console: program output and the terminal, dark like a real terminal */
+  --tp-console: #1b2636;
+  --tp-console-ink: #e9eef5;
+  --tp-console-muted: #aab7c8;
+  --tp-console-rule: #3b4a60;
+  --tp-console-accent: #a8caff;
+  --tp-console-input-ink: #ffe0b3;
+  --tp-console-input-wash: #3a3226;
+  --tp-console-input-rule: #6b5a3f;
+
+  /* Syntax colours */
+  --tp-syn-fg: #202c3e;
+  --tp-syn-bg: var(--tp-surface);
+  --tp-syn-comment: #546478;
+  --tp-syn-keyword: #9b2854;
+  --tp-syn-punctuation: #536478;
+  --tp-syn-type: #7044a0;
+  --tp-syn-function: #11579a;
+  --tp-syn-builtin: #07646c;
+  --tp-syn-number: #8e4817;
+  --tp-syn-string: #21673f;
+  --tp-syn-added: #eaf4ed;
+  --tp-syn-removed: #faeef0;
+  --tp-syn-current: #eaf0f7;
+
+  /* Spacing */
+  --tp-gutter: 64px;
+  --tp-space-1: 8px;
+  --tp-space-2: 16px;
+  --tp-space-3: 24px;
+  --tp-space-4: 32px;
+
+  /* Spacing roles: the larger the step in meaning, the larger the gap */
+  --tp-gap-heading: var(--tp-space-4); /* headline block to content */
+  --tp-gap-block: var(--tp-space-3);   /* between content blocks */
+  --tp-gap-label: 12px;                /* headline to activity label or subtext */
+  --tp-gap-item: var(--tp-space-1);    /* between items in one group */
+  --tp-radius: 8px;
+  --tp-stroke: 1.4px;
+
+  /* Type scale */
+  --tp-type-cover: 72px;
+  --tp-type-section: 58px;
+  --tp-type-subsection: 48px;
+  --tp-type-prompt: 54px;
+  --tp-type-title: 40px;
+  --tp-type-subhead: 26px;
+  --tp-type-body: 24px;
+  --tp-type-card-heading: 22px;
+  --tp-type-card-body: 20px;
+  --tp-type-subtitle: 19px;
+  --tp-type-caption: 18px;
+  --tp-type-small: 15px;
+  --tp-type-meta: 14px;
+  --tp-type-chrome: 13px;
+
+  /* Code: three sizes, picked per slide with codeSize */
+  --tp-code-regular: 20px;
+  --tp-code-dense: 16px;
+  --tp-code-tight: 14px;
+  --tp-code-focus: 32px;
+}
+
+/* Graphite: neutral greys with one warm accent. */
+.tp-slide[data-scheme='graphite'] {
+  --tp-ink: #1c1f24;
+  --tp-muted: #545b66;
+  --tp-rule: #d5d8dd;
+  --tp-surface: #f4f5f6;
+  --tp-line: #8a919b;
+  --tp-cover: #1f2328;
+  --tp-cover-muted: #e3e5e8;
+  --tp-cover-rule: #474d56;
+  --tp-cover-accent: #f2b27a;
+  --tp-section: #3a3f47;
+  --tp-section-muted: #e3e5e8;
+  --tp-section-rule: #6b727c;
+  --tp-subsection: #f1f2f4;
+  --tp-subsection-rule: #cfd3d8;
+  --tp-concept-ink: #a94f17;
+  --tp-concept-wash: #fbf0e7;
+  --tp-output-ink: #464d57;
+  --tp-output-wash: #f0f1f3;
+  --tp-input-ink: #7a3d12;
+  --tp-input-wash: #fbf0e7;
+  --tp-input-rule: #e9c9ae;
+  --tp-syn-fg: #22262c;
+  --tp-syn-comment: #6a717b;
+  --tp-syn-keyword: #a3361c;
+  --tp-syn-punctuation: #5f6670;
+  --tp-syn-type: #6d4aa0;
+  --tp-syn-function: #1f5e94;
+  --tp-syn-builtin: #2a6b5f;
+  --tp-syn-number: #9a5a12;
+  --tp-syn-string: #3c6b2a;
+  --tp-syn-current: #fbf0e7;
+  --tp-console: #22262c;
+  --tp-console-rule: #474d56;
+  --tp-console-accent: #f2b27a;
+}
+
+/* Classic: deep burgundy openings and serif headlines. Shows a font switch. */
+.tp-slide[data-scheme='classic'] {
+  --tp-font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --tp-ink: #221a1c;
+  --tp-muted: #5b4f52;
+  --tp-rule: #dcd3d4;
+  --tp-surface: #f7f4f4;
+  --tp-line: #8f8285;
+  --tp-cover: #3d1620;
+  --tp-cover-muted: #f0e4e6;
+  --tp-cover-rule: #6e3d48;
+  --tp-cover-accent: #f0b9c4;
+  --tp-section: #6b2434;
+  --tp-section-muted: #f0e4e6;
+  --tp-section-rule: #9a5966;
+  --tp-subsection: #f8eef0;
+  --tp-subsection-rule: #e2c9ce;
+  --tp-concept-ink: #7d2639;
+  --tp-concept-wash: #f8eef0;
+  --tp-output-ink: #4f4447;
+  --tp-output-wash: #f4f0f1;
+  --tp-input-ink: #6b2434;
+  --tp-input-wash: #f8eef0;
+  --tp-input-rule: #e2c9ce;
+  --tp-syn-keyword: #8a2246;
+  --tp-syn-function: #2b4f8a;
+  --tp-syn-current: #f8eef0;
+  --tp-console: #2a1a1e;
+  --tp-console-rule: #5a3a42;
+  --tp-console-accent: #f0b9c4;
+}
+
+/*
+ * Dark: the same navy family on a dark canvas, for dim rooms and screens.
+ * Also used for the default scheme when a viewer switches Slidev to dark
+ * mode (the D key or the moon button), so students can pick light or dark.
+ */
+.tp-slide[data-scheme='dark'],
+html.dark .tp-slide[data-scheme='tpen'] {
+  --tp-canvas: #11161e;
+  --tp-ink: #e6ebf2;
+  --tp-muted: #a4b0c0;
+  --tp-rule: #2e3846;
+  --tp-surface: #19212c;
+  --tp-line: #75849a;
+  --tp-cover: #0a0e14;
+  --tp-cover-muted: #d9e3f0;
+  --tp-cover-rule: #2b3646;
+  --tp-section: #1d3757;
+  --tp-section-muted: #d6e2f0;
+  --tp-section-rule: #48668a;
+  --tp-subsection: #162130;
+  --tp-subsection-rule: #2c3b4e;
+  --tp-concept-ink: #93b8ee;
+  --tp-concept-wash: #1b2a3e;
+  --tp-exercise-ink: #e9b57e;
+  --tp-exercise-wash: #33261a;
+  --tp-challenge-ink: #f09bb8;
+  --tp-challenge-wash: #3a1f2b;
+  --tp-hands-on-ink: #93d3aa;
+  --tp-hands-on-wash: #1a3025;
+  --tp-quiz-ink: #c6aaee;
+  --tp-quiz-wash: #2a2340;
+  --tp-refactor-ink: #88d0d9;
+  --tp-refactor-wash: #173035;
+  --tp-output-ink: #b6c2d1;
+  --tp-output-wash: #212a36;
+  --tp-good-ink: #93d3aa;
+  --tp-good-wash: #1a3025;
+  --tp-wait-ink: #e9b57e;
+  --tp-wait-wash: #33261a;
+  --tp-bad-ink: #f29e9e;
+  --tp-bad-wash: #3a1e21;
+  --tp-neutral-ink: #a4b0c0;
+  --tp-neutral-wash: #1f2733;
+  --tp-input-ink: #ffe0b3;
+  --tp-input-wash: #3a3226;
+  --tp-input-rule: #6b5a3f;
+  --tp-console: #0a0e14;
+  --tp-console-rule: #2b3646;
+  --tp-syn-fg: #e3e9f1;
+  --tp-syn-bg: var(--tp-surface);
+  --tp-syn-comment: #8693a6;
+  --tp-syn-keyword: #f29bbb;
+  --tp-syn-punctuation: #a9b4c3;
+  --tp-syn-type: #c9a9f3;
+  --tp-syn-function: #86bbf6;
+  --tp-syn-builtin: #80d4c5;
+  --tp-syn-number: #f2b67d;
+  --tp-syn-string: #a9da8e;
+  --tp-syn-added: #18301f;
+  --tp-syn-removed: #3a1e21;
+  --tp-syn-current: #1d2b3f;
+}

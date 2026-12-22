@@ -1,0 +1,228 @@
+/* The slide frame: canvas, header, main area and footer. */
+
+.slidev-layout.tp-slide {
+  --tp-current-canvas: var(--tp-canvas);
+  --tp-current-ink: var(--tp-ink);
+  --tp-current-muted: var(--tp-muted);
+  --tp-current-rule: var(--tp-rule);
+  --tp-code: var(--tp-code-regular);
+  position: relative;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: var(--tp-space-3);
+  height: 100%;
+  padding: 24px var(--tp-gutter) 20px;
+  background: var(--tp-current-canvas);
+  color: var(--tp-current-ink);
+  font: 400 var(--tp-type-body)/1.35 var(--tp-font-sans);
+  letter-spacing: -0.01em;
+  --slidev-code-font-family: var(--tp-font-mono);
+  --slidev-code-line-height: 1.25;
+  --slidev-code-padding: 12px 18px;
+  --slidev-code-margin: 0;
+  --slidev-code-radius: var(--tp-radius);
+}
+
+.slidev-layout.tp-plain {
+  grid-template-rows: minmax(0, 1fr);
+  gap: 0;
+  padding: 0;
+}
+
+.slidev-layout.tp-header-only {
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: var(--tp-space-2);
+}
+
+/* Canvases. Content slides stay white; dividers and covers set their own. */
+.tp-slide:is([data-canvas='subsection'], [data-canvas='mist']) {
+  --tp-current-canvas: var(--tp-subsection);
+  --tp-current-rule: var(--tp-subsection-rule);
+}
+
+.tp-slide:is([data-canvas='cover'], [data-canvas='ink']) {
+  --tp-current-canvas: var(--tp-cover);
+  --tp-current-ink: var(--tp-cover-ink);
+  --tp-current-muted: var(--tp-cover-muted);
+  --tp-current-rule: var(--tp-cover-rule);
+}
+
+.tp-slide:is([data-canvas='section'], [data-canvas='blue']) {
+  --tp-current-canvas: var(--tp-section);
+  --tp-current-ink: var(--tp-section-ink);
+  --tp-current-muted: var(--tp-section-muted);
+  --tp-current-rule: var(--tp-section-rule);
+}
+
+.tp-slide:is([data-canvas='cover'], [data-canvas='ink'], [data-canvas='section'], [data-canvas='blue']) .tp-main {
+  --accent-ink: var(--tp-cover-accent);
+}
+
+/* Header: numbered section and subsection on the left, the session on the right, a rule below. */
+.tp-header,
+.tp-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--tp-space-3);
+  color: var(--tp-current-muted);
+  font-size: var(--tp-type-chrome);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+}
+
+.tp-header {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--tp-current-rule);
+}
+
+.tp-location { display: inline-flex; align-items: baseline; gap: 6px; }
+.tp-location-name { color: var(--tp-current-ink); font-weight: 520; }
+.tp-number { color: var(--progress-ink, var(--accent-ink)); font: 500 12px/1 var(--tp-font-mono); letter-spacing: 0.04em; }
+.tp-day { margin-left: auto; text-align: right; white-space: nowrap; }
+.tp-breadcrumb-separator { margin-inline: 2px; color: var(--tp-current-rule); }
+
+/* Activity slides: a thin line across the top in the activity's colour. */
+.tp-top-line {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 5px;
+  background: var(--progress-ink);
+}
+
+/* Footer: a rule split into one segment per section, filled as the deck goes on. */
+.tp-footer {
+  position: relative;
+  height: 20px;
+  font-variant-numeric: tabular-nums;
+}
+
+.tp-progress {
+  position: absolute;
+  inset-block-start: -12px;
+  inset-inline: 0;
+  display: flex;
+  gap: 4px;
+  height: 1px;
+}
+
+.tp-footer:not(:has(.tp-progress))::before {
+  position: absolute;
+  inset: -12px 0 auto;
+  height: 1px;
+  background: var(--tp-current-rule);
+  content: '';
+}
+
+.tp-progress-segment {
+  flex-basis: 0;
+  background:
+    linear-gradient(var(--progress-ink), var(--progress-ink)) left / calc(var(--segment-fill, 0) * 100%) 100% no-repeat,
+    var(--tp-current-rule);
+}
+
+.tp-step-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  font: 500 12px/1 var(--tp-font-mono);
+}
+
+.tp-step-control button {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 1px solid var(--tp-current-rule);
+  border-radius: 4px;
+  background: var(--tp-current-canvas);
+  color: var(--tp-current-muted);
+  font-size: 8px;
+  cursor: pointer;
+}
+
+.tp-step-control button:disabled { opacity: 0.4; cursor: default; }
+.tp-step-control button:not(:disabled):hover { border-color: var(--progress-ink); color: var(--progress-ink); }
+
+@media print {
+  .tp-step-control { display: none; }
+  .slidev-layout.tp-slide { print-color-adjust: exact; }
+}
+
+.tp-page-number { white-space: nowrap; }
+
+.tp-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  gap: var(--tp-gap-block);
+}
+
+/* The headline block sits further from the content than content blocks sit from each other. */
+.tp-main > .tp-heading + * { margin-top: calc(var(--tp-gap-heading) - var(--tp-gap-block)); }
+
+/* Text */
+.slidev-layout.tp-slide :is(h1, h2, h3, h4, p, ul, ol, figure, blockquote) { margin: 0; }
+
+.slidev-layout.tp-slide h1 {
+  color: var(--tp-current-ink);
+  font-family: var(--tp-font-display);
+  font-size: var(--tp-type-title);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.slidev-layout.tp-slide :is(h2, h3) {
+  color: var(--tp-current-ink);
+  font-size: var(--tp-type-subhead);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.slidev-layout.tp-slide p { font-size: inherit; line-height: inherit; opacity: 1; }
+
+.slidev-layout.tp-slide :is(h1, h2, h3, p, ul, ol) + :is(p, ul, ol, table),
+.slidev-layout.tp-slide li + li { margin-top: 0.55em; }
+
+/* Subtext: one muted line under the headline. */
+.slidev-layout.tp-slide :is(.tp-heading, .tp-hero) > h1 + p {
+  max-width: 60ch;
+  color: var(--tp-current-muted);
+  font-size: var(--tp-type-subtitle);
+  line-height: 1.4;
+}
+
+.slidev-layout.tp-slide .tp-heading > h1 + p { margin-top: var(--tp-gap-label); }
+.slidev-layout.tp-slide ul { padding-left: 1.25em; list-style: disc; }
+.slidev-layout.tp-slide ol { padding-left: 1.25em; list-style: decimal; }
+.slidev-layout.tp-slide li { line-height: inherit; }
+.slidev-layout.tp-slide li::marker { color: var(--tp-current-muted); }
+.slidev-layout.tp-slide a { color: var(--accent-ink); text-underline-offset: 0.18em; }
+.slidev-layout.tp-slide blockquote { padding: 0; border: 0; background: none; }
+.slidev-layout.tp-slide strong { font-weight: 640; }
+
+/* Inline code and keys */
+.slidev-layout.tp-slide :is(code, pre, kbd) { font-family: var(--tp-font-mono); font-variant-ligatures: none; }
+.slidev-layout.tp-slide :not(pre) > code { padding: 0; background: none; color: inherit; font-size: 0.88em; }
+.slidev-layout.tp-slide h1 code { color: var(--accent-ink); }
+
+/* Steps swap content without motion: a fade inside the scaled slide redraws text blurry until it ends. */
+.slidev-layout.tp-slide .slidev-vclick-target { transition: none; }
+
+/* Screen-reader only text */
+.tp-slide .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
