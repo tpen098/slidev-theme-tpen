@@ -13,12 +13,19 @@
     "type": "git",
     "url": "git+https://github.com/tpen098/slidev-theme-tpen.git"
   },
+  "homepage": "https://github.com/tpen098/slidev-theme-tpen#readme",
+  "bugs": {
+    "url": "https://github.com/tpen098/slidev-theme-tpen/issues"
+  },
   "files": [
     "components",
     "layouts",
     "setup",
     "styles",
     "utils",
+    "docs",
+    "skills",
+    "AGENTS.md",
     "README.md",
     "LICENSE"
   ],
