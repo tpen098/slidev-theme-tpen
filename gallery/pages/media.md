@@ -56,7 +56,7 @@ subsection: Annotated Screenshot
 day: New
 ---
 
-# The Employee App
+# Employee App
 
 <AnnotatedImage :width="480" :markers="[{ x: 14, y: 26 }, { x: 74, y: 58 }]">
 <template #image><img src="/images/lab-employee.png" alt="The employee app window"></template>

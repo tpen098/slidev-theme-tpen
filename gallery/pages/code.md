@@ -168,9 +168,6 @@ class Company:
     def find(self, employee_id):
         matches = [e for e in self.items if e.employee_id == employee_id]
         return matches[0] if matches else None
-
-    def remove(self, employee_id):
-        self.items.remove(self.find(employee_id))
 ```
 
 ---

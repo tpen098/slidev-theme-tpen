@@ -237,7 +237,7 @@ day: Merged
 
 ::heading::
 
-# Checkpoint 2: The Manager
+# Manager Checkpoint
 
 ::default::
 

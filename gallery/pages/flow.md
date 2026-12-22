@@ -77,7 +77,7 @@ day: New
 
 ::heading::
 
-# The Event Loop
+# Event Loop
 
 ::visual::
 
