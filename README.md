@@ -120,6 +120,8 @@ npm run export:gallery   # PDF, needs Playwright Chromium
 | [Design rules](docs/design-rules.md) | The rules every deck follows, from headlines to traces |
 | [AGENTS.md](AGENTS.md) | Instructions for coding agents working in this repo or writing decks |
 | [Deck-writing skill](skills/slidev-theme-tpen/SKILL.md) | A skill an agent can load to write decks with this theme |
+| [Publishing](docs/publishing.md) | How to release a new version to npm |
+| [Changelog](CHANGELOG.md) | What changed in each release |
 
 ## Development
 

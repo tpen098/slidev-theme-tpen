@@ -57,4 +57,4 @@ PDF export (`npm run export:gallery`) needs Playwright's Chromium.
 - Conventional commits (`feat:`, `fix:`, `docs:`, `refactor:`, `chore:`), with a scope for the gallery (`feat(gallery): ...`).
 - One step per commit, one feature per pull request.
 - Pull request descriptions have four parts: summary, list of changes, notes, and tests or verification done.
-- Don't publish to npm or change the package version unless asked.
+- Don't publish to npm or change the package version unless asked. The steps are in `docs/publishing.md`.
