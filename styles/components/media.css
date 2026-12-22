@@ -83,3 +83,45 @@
 .tp-slide[data-canvas='cover'] .resource-link { border-color: var(--tp-cover-rule); background: transparent; color: var(--tp-cover-ink); }
 .tp-slide[data-canvas='cover'] .resource-link small { color: var(--tp-cover-muted); }
 .tp-slide[data-canvas='cover'] .resource-link-qr { padding: 6px; border-radius: 4px; background: var(--tp-canvas); color: var(--tp-ink); }
+
+/* Annotated screenshot */
+.tp-annotated { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: var(--tp-space-4); }
+.tp-annotated-figure { position: relative; max-width: 100%; margin: 0; }
+.tp-annotated-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--tp-rule); border-radius: 6px; }
+.tp-annotated-marker {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 2px solid var(--tp-canvas);
+  border-radius: 50%;
+  background: var(--accent-ink);
+  color: var(--tp-canvas);
+  font: 700 var(--tp-type-meta)/1 var(--tp-font-sans);
+  transform: translate(-50%, -50%);
+}
+.slidev-layout.tp-slide .tp-annotated-steps ol { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: tp-annotated; font-size: var(--tp-type-card-body); }
+.slidev-layout.tp-slide .tp-annotated-steps li { display: flex; gap: 12px; margin: 0; counter-increment: tp-annotated; }
+.slidev-layout.tp-slide .tp-annotated-steps li::before { display: inline-grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--accent-wash); color: var(--accent-ink); font: 700 var(--tp-type-meta)/1 var(--tp-font-sans); content: counter(tp-annotated); }
+
+/* Image pair */
+.tp-image-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--tp-space-3); align-items: start; }
+.tp-image-pair figure { display: grid; gap: var(--tp-space-1); margin: 0; }
+.tp-image-pair img { display: block; width: 100%; height: auto; border: 1px solid var(--tp-rule); border-radius: 6px; }
+.tp-image-pair figcaption { color: var(--tp-muted); font-size: var(--tp-type-caption); text-align: center; }
+
+/* Logo row: one height for every logo. */
+.slidev-layout.tp-slide .tp-logo-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--tp-space-3) var(--tp-space-4); margin: 0; padding: 0; list-style: none; }
+.slidev-layout.tp-slide .tp-logo-row li { margin: 0; }
+.tp-logo-row img { display: block; height: var(--logo-height); width: auto; max-width: 220px; object-fit: contain; }
+
+/* Bar chart */
+.tp-bar-chart { display: grid; gap: 12px; width: 100%; max-width: 760px; margin: 0 auto; }
+.tp-bar-chart-row { display: grid; grid-template-columns: 160px minmax(0, 1fr) 80px; align-items: center; gap: var(--tp-space-2); font-size: var(--tp-type-card-body); }
+.tp-bar-chart-label { text-align: right; }
+.tp-bar-chart-track { height: 34px; border-radius: 4px; background: var(--tp-surface); }
+.tp-bar-chart-bar { display: block; height: 100%; border-radius: 4px; background: color-mix(in srgb, var(--tp-concept-ink) 35%, var(--tp-canvas)); }
+.tp-bar-chart-row[data-highlight='true'] .tp-bar-chart-bar { background: var(--tp-concept-ink); }
+.tp-bar-chart-row[data-highlight='true'] .tp-bar-chart-value { color: var(--tp-concept-ink); font-weight: 650; }
+.tp-bar-chart-value { font: 500 var(--tp-type-caption)/1 var(--tp-font-mono); font-variant-numeric: tabular-nums; }
