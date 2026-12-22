@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useSlideContext } from '@slidev/client'
 import { computed } from 'vue'
-import { activities, isActivity } from '../utils/design'
+import { activities, isActivity, toneVars } from '../utils/design'
 
 /**
  * The activity label under a headline: the activity type, then optional
@@ -23,7 +23,7 @@ const details = computed(() => [props.time ?? $frontmatter.time, props.mode ?? $
 </script>
 
 <template>
-  <div v-if="text" class="tp-activity">
+  <div v-if="text" class="tp-activity" :style="props.activity && isActivity(props.activity) ? toneVars(props.activity, 'accent') : undefined">
     <span>{{ text }}</span>
     <span v-for="detail in details" :key="detail">{{ detail }}</span>
   </div>
