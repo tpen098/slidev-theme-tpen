@@ -3,7 +3,7 @@
  * these variables. A colour scheme only redefines them; components never
  * hard-code a value.
  *
- * Schemes: tpen (default), graphite, classic.
+ * Schemes: tpen (default), graphite, classic, dark.
  * Pick one for a deck with `themeConfig.scheme`, or for one slide with
  * the `scheme` frontmatter key.
  */
@@ -200,4 +200,62 @@
   --tp-console: #2a1a1e;
   --tp-console-rule: #5a3a42;
   --tp-console-accent: #f0b9c4;
+}
+
+/* Dark: the same navy family on a dark canvas, for dim rooms and screens. */
+.tp-slide[data-scheme='dark'] {
+  --tp-canvas: #11161e;
+  --tp-ink: #e6ebf2;
+  --tp-muted: #a4b0c0;
+  --tp-rule: #2e3846;
+  --tp-surface: #19212c;
+  --tp-line: #75849a;
+  --tp-cover: #0a0e14;
+  --tp-cover-muted: #d9e3f0;
+  --tp-cover-rule: #2b3646;
+  --tp-section: #1d3757;
+  --tp-section-muted: #d6e2f0;
+  --tp-section-rule: #48668a;
+  --tp-subsection: #162130;
+  --tp-subsection-rule: #2c3b4e;
+  --tp-concept-ink: #93b8ee;
+  --tp-concept-wash: #1b2a3e;
+  --tp-exercise-ink: #e9b57e;
+  --tp-exercise-wash: #33261a;
+  --tp-challenge-ink: #f09bb8;
+  --tp-challenge-wash: #3a1f2b;
+  --tp-hands-on-ink: #93d3aa;
+  --tp-hands-on-wash: #1a3025;
+  --tp-quiz-ink: #c6aaee;
+  --tp-quiz-wash: #2a2340;
+  --tp-refactor-ink: #88d0d9;
+  --tp-refactor-wash: #173035;
+  --tp-output-ink: #b6c2d1;
+  --tp-output-wash: #212a36;
+  --tp-good-ink: #93d3aa;
+  --tp-good-wash: #1a3025;
+  --tp-wait-ink: #e9b57e;
+  --tp-wait-wash: #33261a;
+  --tp-bad-ink: #f29e9e;
+  --tp-bad-wash: #3a1e21;
+  --tp-neutral-ink: #a4b0c0;
+  --tp-neutral-wash: #1f2733;
+  --tp-input-ink: #ffe0b3;
+  --tp-input-wash: #3a3226;
+  --tp-input-rule: #6b5a3f;
+  --tp-console: #0a0e14;
+  --tp-console-rule: #2b3646;
+  --tp-syn-fg: #e3e9f1;
+  --tp-syn-bg: var(--tp-surface);
+  --tp-syn-comment: #8693a6;
+  --tp-syn-keyword: #f29bbb;
+  --tp-syn-punctuation: #a9b4c3;
+  --tp-syn-type: #c9a9f3;
+  --tp-syn-function: #86bbf6;
+  --tp-syn-builtin: #80d4c5;
+  --tp-syn-number: #f2b67d;
+  --tp-syn-string: #a9da8e;
+  --tp-syn-added: #18301f;
+  --tp-syn-removed: #3a1e21;
+  --tp-syn-current: #1d2b3f;
 }

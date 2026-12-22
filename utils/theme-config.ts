@@ -2,7 +2,7 @@ import { useSlideContext } from '@slidev/client'
 import { computed } from 'vue'
 
 export interface TpenThemeConfig {
-  /** Colour scheme: tpen (default), graphite or classic. */
+  /** Colour scheme: tpen (default), graphite, classic or dark. */
   scheme?: string
   /** Course or event name, shown in the footer and header. */
   course?: string
