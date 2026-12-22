@@ -197,7 +197,8 @@
 }
 
 .slidev-layout.tp-slide .tp-heading > h1 + p { margin-top: 12px; }
-.slidev-layout.tp-slide :is(ul, ol) { padding-left: 1.25em; }
+.slidev-layout.tp-slide ul { padding-left: 1.25em; list-style: disc; }
+.slidev-layout.tp-slide ol { padding-left: 1.25em; list-style: decimal; }
 .slidev-layout.tp-slide li { line-height: inherit; }
 .slidev-layout.tp-slide li::marker { color: var(--tp-current-muted); }
 .slidev-layout.tp-slide a { color: var(--accent-ink); text-underline-offset: 0.18em; }
