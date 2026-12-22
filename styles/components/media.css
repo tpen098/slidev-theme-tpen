@@ -34,7 +34,7 @@
 }
 .slidev-layout.tp-slide .window-frame-body { display: grid; }
 .slidev-layout.tp-slide .window-frame-body > p { margin: 0; display: contents; }
-.slidev-layout.tp-slide .window-frame-body img { display: block; width: 100%; height: auto; }
+.slidev-layout.tp-slide .window-frame-body img { display: block; width: 100%; height: auto; max-height: 100cqh; object-fit: contain; object-position: top; }
 
 /* Video: a still that plays in place, with a link out. */
 .tp-slide .lesson-video { position: relative; width: 100%; height: 100%; min-height: 0; container-type: size; }
@@ -87,6 +87,7 @@
 /* Annotated screenshot */
 .tp-annotated { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: var(--tp-space-4); }
 .tp-annotated-figure { position: relative; max-width: 100%; margin: 0; }
+.tp-annotated-figure > p { display: contents; }
 .tp-annotated-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--tp-rule); border-radius: 6px; }
 .tp-annotated-marker {
   position: absolute;
@@ -108,12 +109,13 @@
 /* Image pair */
 .tp-image-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--tp-space-3); align-items: start; }
 .tp-image-pair figure { display: grid; gap: var(--tp-space-1); margin: 0; }
-.tp-image-pair img { display: block; width: 100%; height: auto; border: 1px solid var(--tp-rule); border-radius: 6px; }
+.tp-image-pair figure > p { display: contents; }
+.tp-image-pair img { display: block; justify-self: center; max-width: 100%; max-height: 300px; width: auto; height: auto; border: 1px solid var(--tp-rule); border-radius: 6px; }
 .tp-image-pair figcaption { color: var(--tp-muted); font-size: var(--tp-type-caption); text-align: center; }
 
 /* Logo row: one height for every logo. */
-.slidev-layout.tp-slide .tp-logo-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--tp-space-3) var(--tp-space-4); margin: 0; padding: 0; list-style: none; }
-.slidev-layout.tp-slide .tp-logo-row li { margin: 0; }
+.slidev-layout.tp-slide .tp-logo-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--tp-space-3) var(--tp-space-4); }
+.slidev-layout.tp-slide .tp-logo-row > p { display: contents; }
 .tp-logo-row img { display: block; height: var(--logo-height); width: auto; max-width: 220px; object-fit: contain; }
 
 /* Bar chart */
