@@ -13,6 +13,7 @@ It gives every deck the same frame, type scale and colours, a small set of layou
 - **Activities:** exercise, challenge, hands-on, quiz and refactor, each with its own colour, plus multiple choice, true or false, ordering, matching, fill in the blank and lab briefs.
 - **Diagrams as components:** flow, decision, chain, cycle, sequence, layers, hub, class relations and a grid fallback. No Mermaid.
 - **Four colour schemes** (`tpen`, `graphite`, `classic`, `dark`), custom fonts and per-token colour overrides.
+- **Light and dark mode for viewers:** students can press D to read the default scheme in dark.
 - **Dark console output:** program output and the terminal share one dark style, with typed input still marked.
 - **One spacing and type scale:** four gap sizes and a fixed type hierarchy, applied by every layout.
 

@@ -157,6 +157,7 @@ Never:
 1. Build: `npx slidev build slides.md`. Fix every error.
 2. Open the deck (`npx slidev slides.md`) and look at every slide, at every step. Check that nothing runs past the footer rule, nothing wraps badly and arrows meet their boxes.
 3. Read every headline and the first word of every sentence against section 5.
-4. Run the checklist at the end of `docs/design-rules.md`.
+4. Press D and look through the deck again in dark mode.
+5. Run the checklist at the end of `docs/design-rules.md`.
 
 When a slide fails a check, fix it by splitting or cutting, never by shrinking.

@@ -22,7 +22,7 @@ defaults:
 ---
 ```
 
-The theme already sets a 16:9 frame, a 960px canvas, no slide transitions, a light colour schema and self-hosted fonts.
+The theme already sets a 16:9 frame, a 960px canvas, no slide transitions and self-hosted fonts. Decks open in light mode and viewers can switch to dark with the D key; set `colorSchema: light` or `colorSchema: dark` to lock it. See [Theming](theming.md#light-and-dark-mode).
 
 ### themeConfig
 

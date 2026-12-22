@@ -51,6 +51,23 @@ A scheme is a set of token values under `.tp-slide[data-scheme='name']`. Put it 
 
 Only the tokens that differ need to be listed. To ship a scheme with the theme, add it to `styles/tokens.css` and show it on the schemes board of the gallery.
 
+## Light and Dark Mode
+
+Decks open in light mode. Anyone viewing a deck, students included, can switch to dark with the **D** key or the moon button in the slide controls. The default `tpen` scheme then uses the dark scheme's colours. The choice is remembered in that browser.
+
+Slides with `scheme: graphite` or `scheme: classic` keep their own colours, and `scheme: dark` is always dark.
+
+To lock a deck to one mode, set `colorSchema` in the headmatter:
+
+```yaml
+---
+theme: tpen
+colorSchema: light   # or dark; leave it out to let viewers choose
+---
+```
+
+A PDF export uses light mode unless you pass `--dark`.
+
 ## Fonts
 
 The theme bundles Inter for prose and Source Code Pro for code, so decks work offline. Change them with `themeConfig.fonts`:
