@@ -7,20 +7,21 @@ When a rule and a request disagree, the request wins for that slide. When two ru
 ## Contents
 
 1. [Slide Size and Splitting](#slide-size-and-splitting)
-2. [Headlines](#headlines)
-3. [Subtext and Body Text](#subtext-and-body-text)
-4. [Code](#code)
-5. [Output, Input and Traces](#output-input-and-traces)
-6. [Activities](#activities)
-7. [Callouts](#callouts)
-8. [Diagrams](#diagrams)
-9. [Images, Screenshots and Logos](#images-screenshots-and-logos)
-10. [Frame, Header and Footer](#frame-header-and-footer)
-11. [Colour and Visual Weight](#colour-and-visual-weight)
-12. [Navigation and Reveals](#navigation-and-reveals)
-13. [Labs and Hands-On Work](#labs-and-hands-on-work)
-14. [Styling in Decks](#styling-in-decks)
-15. [Checklist Before Sharing a Deck](#checklist-before-sharing-a-deck)
+2. [Spacing and Type Hierarchy](#spacing-and-type-hierarchy)
+3. [Headlines](#headlines)
+4. [Subtext and Body Text](#subtext-and-body-text)
+5. [Code](#code)
+6. [Output, Input and Traces](#output-input-and-traces)
+7. [Activities](#activities)
+8. [Callouts](#callouts)
+9. [Diagrams](#diagrams)
+10. [Images, Screenshots and Logos](#images-screenshots-and-logos)
+11. [Frame, Header and Footer](#frame-header-and-footer)
+12. [Colour and Visual Weight](#colour-and-visual-weight)
+13. [Navigation and Reveals](#navigation-and-reveals)
+14. [Labs and Hands-On Work](#labs-and-hands-on-work)
+15. [Styling in Decks](#styling-in-decks)
+16. [Checklist Before Sharing a Deck](#checklist-before-sharing-a-deck)
 
 ## Slide Size and Splitting
 
@@ -35,6 +36,30 @@ Show only the method or block that changed, not the whole class again. When a li
 
 **Leave space.**
 The layouts already set the gaps. Don't fill empty areas with extra boxes, icons or text.
+
+## Spacing and Type Hierarchy
+
+**Space follows meaning.**
+The bigger the step in meaning, the bigger the gap. Four gaps cover every slide:
+
+| Gap | Size | Token |
+| --- | --- | --- |
+| Headline block to the content | 32px | `--tp-gap-heading` |
+| Between content blocks, such as code and its output | 24px | `--tp-gap-block` |
+| Headline to its activity label or subtext | 12px | `--tp-gap-label` |
+| Between items in one group, such as stacked callouts | 8px | `--tp-gap-item` |
+
+**The headline block reads as one unit.**
+The headline, its activity label and its subtext sit close together. The content starts clearly below them, never right under the label.
+
+**Type size follows rank.**
+Only the headline uses the title size (40px). Headings inside the content use the subhead size (26px) or smaller, body text 24px or smaller, and labels, captions and the frame are smallest. Nothing inside the content is as large as the headline. The exceptions are deliberate focus pieces, such as a big number or a single focus line of code.
+
+**Make something stand out with colour or weight, not size.**
+A term, a name or a key value inside the content gets the accent colour or a heavier weight. Making it bigger competes with the headline.
+
+**Use the tokens for every gap and size.**
+Hand-set margins and font sizes drift apart from slide to slide. The layouts and components already apply the gaps above.
 
 ## Headlines
 
@@ -100,6 +125,9 @@ Use the line marks (`# [!code ++]`, `# [!code --]`, `# [!code hl]`) to show what
 Use the `BeforeAfter` component with a one-line reason, not two separate slides that the class has to compare from memory.
 
 ## Output, Input and Traces
+
+**Program output looks like a terminal.**
+The output panel and the terminal share one dark console style, because that is where the output appears when students run the code.
 
 **Typed input looks different from output.**
 Use `ConsoleTranscript` or `Terminal`, which style what the user types apart from what the program prints.
@@ -228,6 +256,7 @@ Colours, fonts, sizes and spacing come from `--tp-*` variables. No hex values in
 
 - Every headline is a noun or a question, in Title Case, and doesn't open with code or "The".
 - No slide overflows the frame or runs past the footer rule.
+- The headline block sits clearly apart from the content, and nothing in the content is as large as the headline.
 - Subtext is one line or absent, and nothing is said twice.
 - Code uses a set size, starts at the top and shows output below unless columns compare better.
 - Typed input is styled as input, and traces start blank.
