@@ -152,3 +152,9 @@
 }
 .tp-answer:is([data-kind='true'], [data-kind='correct']) { background: var(--tp-good-wash); color: var(--tp-good-ink); box-shadow: inset 0 0 0 1px var(--tp-good-ink); }
 .tp-answer:is([data-kind='false'], [data-kind='wrong']) { background: var(--tp-bad-wash); color: var(--tp-bad-ink); box-shadow: inset 0 0 0 1px var(--tp-bad-ink); }
+
+/* Card row: peers side by side without a styled div. */
+.tp-card-row { display: flex; justify-content: center; align-items: flex-start; gap: var(--tp-space-3); }
+.tp-card-row[data-align='center'] { align-items: center; }
+.tp-card-row[data-align='end'] { align-items: flex-end; }
+.tp-card-row[data-wrap='true'] { flex-wrap: wrap; }
