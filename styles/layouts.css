@@ -72,9 +72,10 @@
 /* Default: prose, a grid of peer boxes, or a numbered sequence */
 .tp-prose > :is(p, ul, ol) { max-width: 48ch; }
 /* A block under the headline in a prose slide gets a full section gap, like tables and figures. */
-.slidev-layout.tp-slide .tp-prose > :not(h1, h2, h3, p, ul, ol, .tp-activity) { margin-top: var(--tp-space-3); }
-.slidev-layout.tp-slide .tp-prose > :not(h1, h2, h3, p, ul, ol, .tp-activity) + :not(h1, h2, h3, p, ul, ol, .tp-activity) { margin-top: var(--tp-space-1); }
-.slidev-layout.tp-slide .tp-prose > table { margin-top: var(--tp-space-4); }
+.slidev-layout.tp-slide .tp-prose > :not(h1, h2, h3, p, ul, ol, .tp-activity) { margin-top: var(--tp-gap-block); }
+.slidev-layout.tp-slide .tp-prose > :not(h1, h2, h3, p, ul, ol, .tp-activity) + :not(h1, h2, h3, p, ul, ol, .tp-activity) { margin-top: var(--tp-gap-item); }
+/* In a prose slide the headline block and the content share one column: the first block after it gets the heading gap. */
+.slidev-layout.tp-slide .tp-prose > :is(h1, h1 + p) + :not(.tp-activity, h1 + p) { margin-top: var(--tp-gap-heading); }
 
 .tp-split,
 .tp-grid {
@@ -206,7 +207,7 @@
 }
 
 .tp-heading > h1 + .tp-activity,
-.tp-heading > .tp-activity + p { margin-top: 10px; }
+.tp-heading > .tp-activity + p { margin-top: var(--tp-gap-label); }
 .tp-activity > span:first-child { padding: 4px 8px; border-radius: 4px; background: var(--accent-wash); }
 .tp-activity span + span { padding-left: var(--tp-space-2); border-left: 1px solid var(--tp-rule); align-self: center; }
 
@@ -321,5 +322,5 @@
 /* Headings: the activity label sits right under the headline, above any subtext. */
 .tp-heading { display: flex; flex-direction: column; align-items: stretch; }
 .tp-heading > h1 { order: -2; }
-.tp-heading > .tp-activity { order: -1; align-self: flex-start; margin-top: 10px; }
+.tp-heading > .tp-activity { order: -1; align-self: flex-start; margin-top: var(--tp-gap-label); }
 .tp-lead { font-size: var(--tp-type-subtitle); color: var(--tp-muted); }

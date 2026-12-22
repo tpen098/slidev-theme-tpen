@@ -90,6 +90,12 @@
   --tp-space-2: 16px;
   --tp-space-3: 24px;
   --tp-space-4: 32px;
+
+  /* Spacing roles: the larger the step in meaning, the larger the gap */
+  --tp-gap-heading: var(--tp-space-4); /* headline block to content */
+  --tp-gap-block: var(--tp-space-3);   /* between content blocks */
+  --tp-gap-label: 12px;                /* headline to activity label or subtext */
+  --tp-gap-item: var(--tp-space-1);    /* between items in one group */
   --tp-radius: 8px;
   --tp-stroke: 1.4px;
 
