@@ -516,7 +516,7 @@ Two or more classes joined by one relationship. The owner or parent goes in the 
 
 ### ClassTree
 
-A parent class (in the `parent` slot) above its subclasses (in the default slot).
+A parent class (in the `parent` slot) above its subclasses (in the default slot). With `direction="right"` the parent sits on the left and the subclasses stack on the right, which suits many subclasses or long class names. `--tree-gap` sets the space between subclasses.
 
 | Prop | Type |
 | --- | --- |

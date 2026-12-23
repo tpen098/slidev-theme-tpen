@@ -193,6 +193,18 @@
   height: 13px;
   border-left: var(--tp-stroke) solid var(--tree-line);
 }
+/* Direction right: the parent on the left, its subclasses stacked on the right on one shared line. */
+.slidev-layout.tp-slide .class-tree[data-direction='right'] { --tree-gap: var(--tp-space-2); grid-auto-flow: column; align-items: center; justify-content: center; }
+.slidev-layout.tp-slide .class-tree[data-direction='right'] .class-tree-link { grid-auto-flow: column; align-items: center; width: 44px; height: auto; }
+.slidev-layout.tp-slide .class-tree[data-direction='right'] .class-tree-arrow { margin-right: -2px; transform: rotate(-90deg); }
+.slidev-layout.tp-slide .class-tree[data-direction='right'] .class-tree-link::after { width: 25px; height: 0; border-top: var(--tp-stroke) solid var(--tree-line); border-left: 0; }
+.slidev-layout.tp-slide .class-tree[data-direction='right'] .class-tree-relation { top: auto; bottom: calc(50% + 9px); left: 50%; transform: translateX(-50%); }
+.slidev-layout.tp-slide .class-tree[data-direction='right'] .class-tree-children { flex-direction: column; justify-content: start; padding: 0 0 0 14px; }
+.slidev-layout.tp-slide .class-tree[data-direction='right'] .class-tree-children > *::before { top: calc(var(--tree-gap) / -2); bottom: calc(var(--tree-gap) / -2); left: -14px; right: auto; border-top: 0; border-left: var(--tp-stroke) solid var(--tree-line); }
+.slidev-layout.tp-slide .class-tree[data-direction='right'] .class-tree-children > *:first-child::before { top: 50%; left: -14px; }
+.slidev-layout.tp-slide .class-tree[data-direction='right'] .class-tree-children > *:last-child::before { bottom: 50%; right: auto; }
+.slidev-layout.tp-slide .class-tree[data-direction='right'] .class-tree-children > *:only-child::before { display: none; }
+.slidev-layout.tp-slide .class-tree[data-direction='right'] .class-tree-children > *::after { top: 50%; left: -14px; width: 13px; height: 0; border-top: var(--tp-stroke) solid var(--tree-line); border-left: 0; }
 /* A wide class card puts methods beside attributes, for a parent that sits above a tree. */
 .slidev-layout.tp-slide .class-card[data-wide='true'] { grid-template-columns: auto auto; }
 .slidev-layout.tp-slide .class-card[data-wide='true'] .class-card-header { grid-column: 1 / -1; }
