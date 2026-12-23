@@ -158,3 +158,6 @@
 .tp-card-row[data-align='center'] { align-items: center; }
 .tp-card-row[data-align='end'] { align-items: flex-end; }
 .tp-card-row[data-wrap='true'] { flex-wrap: wrap; }
+/* Beside a table, cards keep their size and the table shrinks and wraps its text to fit the row. */
+.tp-card-row:has(> .tp-table) > :not(.tp-table) { flex-shrink: 0; }
+.tp-card-row > .tp-table { flex: 0 1 auto; min-width: 0; }

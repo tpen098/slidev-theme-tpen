@@ -76,7 +76,22 @@
   --slidev-code-radius: 0 0 var(--tp-radius) var(--tp-radius);
 }
 
-.slidev-layout.tp-slide .tp-file:not(:has(+ .slidev-code-wrapper)):last-child { border-bottom: 1px solid var(--tp-rule); border-radius: var(--tp-radius); }
+/* A file label with no code under it names the file to work in: a closed chip as wide as the name. */
+.slidev-layout.tp-slide .tp-file:not(:has(+ .slidev-code-wrapper)):last-child {
+  gap: 8px;
+  width: fit-content;
+  max-width: 100%;
+  border-bottom: 1px solid var(--tp-rule);
+  border-radius: var(--tp-radius);
+}
+.slidev-layout.tp-slide .tp-file:not(:has(+ .slidev-code-wrapper)):last-child::before {
+  flex: none;
+  width: 15px;
+  height: 15px;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M25.7 9.3l-7-7A1 1 0 0 0 18 2H8a2 2 0 0 0-2 2v24a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V10a1 1 0 0 0-.3-.7zM18 4.4l5.6 5.6H18zM24 28H8V4h8v6a2 2 0 0 0 2 2h6z'/%3E%3C/svg%3E") no-repeat center / contain;
+  content: '';
+}
 
 /* Output and other labelled panels */
 .lesson-panel {
@@ -150,7 +165,8 @@
 
 .tp-slide[data-output-position='aside'] :is(.tp-heading, .tp-code-visual) { grid-column: 1 / -1; }
 .tp-slide[data-output-position='aside'] .tp-code-output { grid-column: 2; grid-row: 2; }
-.tp-slide[data-output-position='aside'] .tp-code-output pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.slidev-layout.tp-slide[data-output-position='aside'] .tp-code-output pre,
+.slidev-layout.tp-slide[data-output-position='aside'] .tp-code-output pre.slidev-code .line { white-space: pre-wrap; overflow-wrap: anywhere; }
 
 .slidev-layout.tp-slide[data-visual-position='aside'] .tp-main {
   display: grid;

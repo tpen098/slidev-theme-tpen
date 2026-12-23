@@ -85,7 +85,7 @@ Styles a markdown table placed in its slot.
 
 | Prop | Type |
 | --- | --- |
-| `tight` | Smaller rows for longer tables |
+| `tight` | Smaller rows for longer tables, in every layout including exercises |
 | `code` | Monospace first column |
 
 ### Checklist
@@ -124,7 +124,7 @@ A list of links with readable addresses.
 
 ### CardRow
 
-Lays out cards or objects side by side.
+Lays out cards or objects side by side. Cards keep their size; a `DataTable` in the row takes the room left and wraps its text to fit.
 
 | Prop | Type |
 | --- | --- |
@@ -516,7 +516,7 @@ Two or more classes joined by one relationship. The owner or parent goes in the 
 
 ### ClassTree
 
-A parent class (in the `parent` slot) above its subclasses (in the default slot).
+A parent class (in the `parent` slot) above its subclasses (in the default slot). With `direction="right"` the parent sits on the left and the subclasses stack on the right, which suits many subclasses or long class names. `--tree-gap` sets the space between subclasses.
 
 | Prop | Type |
 | --- | --- |
@@ -624,11 +624,12 @@ Two pictures side by side, in the `left` and `right` slots.
 
 ### LogoRow
 
-Logos (as `<img>` in the slot) at one height.
+Logos (as `<img>` in the slot) at one height. On a dark slide the row sits on a light plate, so dark logos such as Django's stay visible.
 
 | Prop | Type |
 | --- | --- |
 | `height` | Height in pixels |
+| `plate` | `auto` (default: a light plate on dark slides only), `always` or `never` |
 
 ### LessonVideo
 

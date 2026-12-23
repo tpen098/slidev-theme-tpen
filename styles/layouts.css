@@ -221,11 +221,13 @@
 .tp-exercise-body > section + section { margin-top: var(--tp-space-2); }
 .tp-exercise-body[data-output-position='aside'] {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+  grid-template-columns: var(--aside-columns, minmax(0, 1fr) minmax(0, 0.8fr));
   gap: var(--tp-space-3);
 }
 .tp-exercise-body[data-output-position='aside'] > section + section { margin-top: 0; }
 .slidev-layout.tp-slide .tp-exercise-body table :is(th, td) { padding: 7px 12px; font-size: var(--tp-type-subtitle); }
+/* A tight table keeps its tight size inside an exercise too. */
+.slidev-layout.tp-slide .tp-exercise-body .tp-table[data-tight='true'] :is(th, td) { padding: 6px 10px; font-size: var(--tp-type-caption); }
 
 .tp-check {
   align-self: stretch;

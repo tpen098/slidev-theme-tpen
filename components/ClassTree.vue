@@ -1,5 +1,6 @@
 <script setup lang="ts">
 // A parent class above its subclasses, joined by "is a" lines with a hollow arrow at the parent.
+// direction="right" puts the parent on the left and stacks the subclasses on the right.
 // Subclass cards list only what they add or override; the parent's members are inherited.
 defineProps<{
   label?: string
