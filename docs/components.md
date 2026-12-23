@@ -124,7 +124,7 @@ A list of links with readable addresses.
 
 ### CardRow
 
-Lays out cards or objects side by side.
+Lays out cards or objects side by side. Cards keep their size; a `DataTable` in the row takes the room left and wraps its text to fit.
 
 | Prop | Type |
 | --- | --- |
