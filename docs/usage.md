@@ -177,6 +177,7 @@ An activity slide with a task, optional starter code and a check.
 | `activity` | Default `exercise` |
 | `file` | File name for the starter code |
 | `outputPosition` | `below` or `aside`, for an expected output panel |
+| `asideWidth` | With `aside`, the starter column: `narrow`, `medium` (default), `wide`, `fit` (as wide as its content) or a number of pixels for a fixed width |
 
 Slots: `heading`, `default` (the task), `starter`, `output`, `check`.
 
