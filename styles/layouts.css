@@ -226,6 +226,8 @@
 }
 .tp-exercise-body[data-output-position='aside'] > section + section { margin-top: 0; }
 .slidev-layout.tp-slide .tp-exercise-body table :is(th, td) { padding: 7px 12px; font-size: var(--tp-type-subtitle); }
+/* A tight table keeps its tight size inside an exercise too. */
+.slidev-layout.tp-slide .tp-exercise-body .tp-table[data-tight='true'] :is(th, td) { padding: 6px 10px; font-size: var(--tp-type-caption); }
 
 .tp-check {
   align-self: stretch;

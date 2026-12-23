@@ -85,7 +85,7 @@ Styles a markdown table placed in its slot.
 
 | Prop | Type |
 | --- | --- |
-| `tight` | Smaller rows for longer tables |
+| `tight` | Smaller rows for longer tables, in every layout including exercises |
 | `code` | Monospace first column |
 
 ### Checklist
