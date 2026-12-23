@@ -165,7 +165,8 @@
 
 .tp-slide[data-output-position='aside'] :is(.tp-heading, .tp-code-visual) { grid-column: 1 / -1; }
 .tp-slide[data-output-position='aside'] .tp-code-output { grid-column: 2; grid-row: 2; }
-.tp-slide[data-output-position='aside'] .tp-code-output pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.slidev-layout.tp-slide[data-output-position='aside'] .tp-code-output pre,
+.slidev-layout.tp-slide[data-output-position='aside'] .tp-code-output pre.slidev-code .line { white-space: pre-wrap; overflow-wrap: anywhere; }
 
 .slidev-layout.tp-slide[data-visual-position='aside'] .tp-main {
   display: grid;
