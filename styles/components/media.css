@@ -117,6 +117,17 @@
 .slidev-layout.tp-slide .tp-logo-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--tp-space-3) var(--tp-space-4); }
 .slidev-layout.tp-slide .tp-logo-row > p { display: contents; }
 .tp-logo-row img { display: block; height: var(--logo-height); width: auto; max-width: 220px; object-fit: contain; }
+/* On a dark slide the logos sit on a light plate, so dark logos stay visible.
+   The plate reaches past the row's sides instead of narrowing it, so the logos wrap as they would without it. */
+.slidev-layout.tp-slide .tp-logo-row[data-plate='always'],
+.slidev-layout.tp-slide[data-scheme='dark'] .tp-logo-row[data-plate='auto'],
+html.dark .slidev-layout.tp-slide[data-scheme='tpen'] .tp-logo-row[data-plate='auto'] {
+  margin-inline: calc(-1 * var(--tp-space-1));
+  padding: var(--tp-space-1);
+  border-radius: var(--tp-radius);
+  background: var(--tp-plate);
+  color: var(--tp-plate-ink);
+}
 
 /* Bar chart */
 .tp-bar-chart { display: grid; gap: 12px; width: 100%; max-width: 760px; margin: 0 auto; }

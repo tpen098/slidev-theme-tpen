@@ -147,6 +147,12 @@ Inside a slide, `--accent-ink` and `--accent-wash` hold the slide's current tone
 | --- | --- |
 | `--tp-input-ink`, `--tp-input-wash`, `--tp-input-rule` | What the user types in a transcript |
 
+### Plate
+
+| Token | Use |
+| --- | --- |
+| `--tp-plate`, `--tp-plate-ink` | A light backing, and text on it, for logos drawn for a light page. `LogoRow` uses it on dark slides |
+
 ### Console
 
 The output panel and the terminal draw with these, so they look the same.

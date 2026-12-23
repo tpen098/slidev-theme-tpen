@@ -624,11 +624,12 @@ Two pictures side by side, in the `left` and `right` slots.
 
 ### LogoRow
 
-Logos (as `<img>` in the slot) at one height.
+Logos (as `<img>` in the slot) at one height. On a dark slide the row sits on a light plate, so dark logos such as Django's stay visible.
 
 | Prop | Type |
 | --- | --- |
 | `height` | Height in pixels |
+| `plate` | `auto` (default: a light plate on dark slides only), `always` or `never` |
 
 ### LessonVideo
 

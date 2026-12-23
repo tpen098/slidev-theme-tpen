@@ -64,6 +64,10 @@
   --tp-neutral-ink: #4b5a6c;
   --tp-neutral-wash: #f1f3f6;
 
+  /* Plate: a light backing for logos and pictures drawn for a light page */
+  --tp-plate: #ffffff;
+  --tp-plate-ink: #182232;
+
   /* What a user typed, kept apart from what a program printed */
   --tp-input-ink: #21466f;
   --tp-input-wash: #e8f1fc;
