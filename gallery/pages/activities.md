@@ -111,6 +111,35 @@ print("Total:", c)
 ```
 
 ---
+layout: exercise
+activity: hands-on
+file: exercise/bank.py
+section: Activities
+subsection: Hands-on
+day: New
+---
+
+::heading::
+
+# Protect the Balance
+
+::default::
+
+<CardRow>
+<ClassCard compact name="BankAccount" :attributes="['owner', { name: '_balance', tag: 'protected' }]" :methods="['balance', 'deposit', 'withdraw']" />
+
+<DataTable tight>
+
+| Method | Change |
+| --- | --- |
+| `_balance` | Store the balance with a leading underscore so other code leaves it alone |
+| `balance` | A read-only property that returns it |
+| `withdraw(amount)` | Refuse an amount larger than the balance and print why |
+
+</DataTable>
+</CardRow>
+
+---
 layout: default
 activity: quiz
 section: Activities
