@@ -1,11 +1,8 @@
 <script setup lang="ts">
-import { useNav, useSlideContext } from '@slidev/client'
+import { useSlideContext } from '@slidev/client'
 import { computed } from 'vue'
 
 const { $clicks, $clicksContext, $nav } = useSlideContext()
-// Slidev exports PDFs with screen styles, so the print rule in frame.css never
-// applies there. Print mode covers the export and the print page.
-const { isPrintMode } = useNav()
 
 const total = computed(() => $clicksContext.total)
 const step = computed(() => Math.min($clicks.value, total.value))
@@ -21,7 +18,7 @@ function run(event: MouseEvent, action: 'next' | 'prev') {
 </script>
 
 <template>
-  <span v-if="total > 0 && !isPrintMode" class="tp-step-control">
+  <span v-if="total > 0" class="tp-step-control">
     <button type="button" aria-label="Previous step" :disabled="step === 0" @click="run($event, 'prev')">
       <span aria-hidden="true">◀</span>
     </button>
